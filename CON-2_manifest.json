@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "minLauncherVersion": null,
-  "generatedAt": "2026-11-25T23:09:27.7673147+00:00",
+  "generatedAt": "2026-11-29T23:16:52.0553284+00:00",
   "server": {
     "id": "con-server",
     "name": "CON",
@@ -32,6 +32,19 @@
       "sizeBytes": 106765941,
       "updated": "2026-11-25",
       "added": "2026-11-25",
+      "side": "both",
+      "required": true
+    },
+    {
+      "id": "Sansara-EventRewards",
+      "name": "EventRewards",
+      "version": "0.5.33",
+      "source": "thunderstore",
+      "url": "https://thunderstore.io/package/download/Sansara/EventRewards/0.5.33/",
+      "sha256": "60b9f2b3cfa56b05ef2c643160fd69108d8c944cd6ecadd3ab5874f3604a1cf6",
+      "sizeBytes": 240336,
+      "updated": "2026-11-29",
+      "added": "2026-11-29",
       "side": "both",
       "required": true
     },
@@ -101,6 +114,19 @@
       "required": true
     },
     {
+      "id": "romaindurand-OverweightSkill",
+      "name": "OverweightSkill",
+      "version": "1.0.2",
+      "source": "thunderstore",
+      "url": "https://thunderstore.io/package/download/romaindurand/OverweightSkill/1.0.2/",
+      "sha256": "6e63a77aa921eaa6f4c790482dc6747072c7bf71eaf9c4a0727d9d72044f806d",
+      "sizeBytes": 17834,
+      "updated": "2026-11-29",
+      "added": "2026-11-29",
+      "side": "client",
+      "required": false
+    },
+    {
       "id": "Vapok-ShieldMeBruh",
       "name": "ShieldMeBruh",
       "version": "2.1.7",
@@ -110,6 +136,19 @@
       "sizeBytes": 461959,
       "updated": "2026-11-25",
       "added": "2026-11-25",
+      "side": "both",
+      "required": true
+    },
+    {
+      "id": "mage38-Vanilla_Fix",
+      "name": "Vanilla Fix",
+      "version": "1.20.0",
+      "source": "thunderstore",
+      "url": "https://thunderstore.io/package/download/mage38/Vanilla_Fix/1.20.0/",
+      "sha256": "40bafcacc3adcb5555ce605fafc2955ff402b02affbbcb8899f43b5d474c7939",
+      "sizeBytes": 182466,
+      "updated": "2026-11-29",
+      "added": "2026-11-29",
       "side": "client",
       "required": false
     },
