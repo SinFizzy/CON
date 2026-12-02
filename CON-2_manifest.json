@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "minLauncherVersion": null,
-  "generatedAt": "2026-11-29T23:16:52.0553284+00:00",
+  "generatedAt": "2026-12-02T01:46:34.8309575+00:00",
   "server": {
     "id": "con-server",
     "name": "CON",
@@ -64,12 +64,12 @@
     {
       "id": "Krool-Krool_World_UI",
       "name": "Krool World UI",
-      "version": "0.18.1",
+      "version": "0.18.2",
       "source": "thunderstore",
-      "url": "https://thunderstore.io/package/download/Krool/Krool_World_UI/0.18.1/",
-      "sha256": "3419bb6c8718a38499e304c1457c6decd44874d8acdc3ac4be003637c9cdd146",
-      "sizeBytes": 617098,
-      "updated": "2026-11-19",
+      "url": "https://thunderstore.io/package/download/Krool/Krool_World_UI/0.18.2/",
+      "sha256": "5dab681ef6962faa99d55603d39a90078a8a61090568b7d3f198c0fdd0aa5d3c",
+      "sizeBytes": 617733,
+      "updated": "2026-11-26",
       "added": "2026-11-25",
       "side": "client",
       "required": false
@@ -151,6 +151,19 @@
       "added": "2026-11-29",
       "side": "client",
       "required": false
+    },
+    {
+      "id": "DJAventuras-Wavekeeper",
+      "name": "Wavekeeper",
+      "version": "0.3.0",
+      "source": "thunderstore",
+      "url": "https://thunderstore.io/package/download/DJAventuras/Wavekeeper/0.3.0/",
+      "sha256": "f8f45bd5c3597e82f9dfb787589bd0413ee7ca05b5b372e6bf5776a5952075ba",
+      "sizeBytes": 184118,
+      "updated": "2026-12-02",
+      "added": "2026-12-02",
+      "side": "both",
+      "required": true
     },
     {
       "id": "ValheimModding-YamlDotNet",
