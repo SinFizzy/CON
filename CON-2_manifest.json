@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "minLauncherVersion": null,
-  "generatedAt": "2026-12-02T01:46:34.8309575+00:00",
+  "generatedAt": "2026-12-12T05:41:59.6729384+00:00",
   "server": {
     "id": "con-server",
     "name": "CON",
@@ -38,12 +38,12 @@
     {
       "id": "Sansara-EventRewards",
       "name": "EventRewards",
-      "version": "0.5.33",
+      "version": "0.5.37",
       "source": "thunderstore",
-      "url": "https://thunderstore.io/package/download/Sansara/EventRewards/0.5.33/",
-      "sha256": "60b9f2b3cfa56b05ef2c643160fd69108d8c944cd6ecadd3ab5874f3604a1cf6",
-      "sizeBytes": 240336,
-      "updated": "2026-11-29",
+      "url": "https://thunderstore.io/package/download/Sansara/EventRewards/0.5.37/",
+      "sha256": "6a430ae87f0fb578679567854e8ac174b10418e655c39d4908ac34df8d043901",
+      "sizeBytes": 252574,
+      "updated": "2026-12-07",
       "added": "2026-11-29",
       "side": "both",
       "required": true
