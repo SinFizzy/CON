@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "minLauncherVersion": null,
-  "generatedAt": "2026-12-13T20:55:54.0767145+00:00",
+  "generatedAt": "2026-12-14T14:03:45.4200346+00:00",
   "server": {
     "id": "con-server",
     "name": "CON",
@@ -23,6 +23,19 @@
   },
   "mods": [
     {
+      "id": "DigiTeam-Auto_Map_Pins",
+      "name": "Auto Map Pins",
+      "version": "1.2.8",
+      "source": "thunderstore",
+      "url": "https://thunderstore.io/package/download/DigiTeam/Auto_Map_Pins/1.2.8/",
+      "sha256": "c62fa350d6a87427f3a810e0fec5e30b5329a56737b21aea311b4fda75061fcf",
+      "sizeBytes": 840902,
+      "updated": "2026-11-21",
+      "added": "2026-12-14",
+      "side": "client",
+      "required": false
+    },
+    {
       "id": "Yggdrah-BeastMarketOutpost",
       "name": "BeastMarketOutpost",
       "version": "1.0.3",
@@ -32,6 +45,71 @@
       "sizeBytes": 106765941,
       "updated": "2026-11-25",
       "added": "2026-11-25",
+      "side": "both",
+      "required": true
+    },
+    {
+      "id": "DigiTeam-Building_Tweaks",
+      "name": "Building Tweaks",
+      "version": "1.0.36",
+      "source": "thunderstore",
+      "url": "https://thunderstore.io/package/download/DigiTeam/Building_Tweaks/1.0.36/",
+      "sha256": "21270a41d5a24e4a4386d7132f0079d4c7716eb908842c16a02b6345ac23d5c4",
+      "sizeBytes": 372893,
+      "updated": "2026-11-22",
+      "added": "2026-12-14",
+      "side": "both",
+      "required": true
+    },
+    {
+      "id": "DigiTeam-Combat_and_Loot",
+      "name": "Combat and Loot",
+      "version": "1.0.27",
+      "source": "thunderstore",
+      "url": "https://thunderstore.io/package/download/DigiTeam/Combat_and_Loot/1.0.27/",
+      "sha256": "56e15894fba93caf584fb45e1a481d119ae8e8ca0fde06dfacf95c1a8d94efe8",
+      "sizeBytes": 157045,
+      "updated": "2026-11-28",
+      "added": "2026-12-14",
+      "side": "both",
+      "required": true
+    },
+    {
+      "id": "DigiTeam-Crafting_and_Automation",
+      "name": "Crafting and Automation",
+      "version": "1.0.35",
+      "source": "thunderstore",
+      "url": "https://thunderstore.io/package/download/DigiTeam/Crafting_and_Automation/1.0.35/",
+      "sha256": "40c1b54dc3ea112414441f63d6630de7ac044e38bf03af8aecbf6ec57c8c571f",
+      "sizeBytes": 198517,
+      "updated": "2026-12-02",
+      "added": "2026-12-14",
+      "side": "both",
+      "required": true
+    },
+    {
+      "id": "DigiTeam-Epic_Loot_Addons",
+      "name": "Epic Loot Addons",
+      "version": "1.0.37",
+      "source": "thunderstore",
+      "url": "https://thunderstore.io/package/download/DigiTeam/Epic_Loot_Addons/1.0.37/",
+      "sha256": "3bff70a4a9c9f6977ff777ba6e315d89448f8804bd8f61b71ca150e114b1c332",
+      "sizeBytes": 177243,
+      "updated": "2026-12-02",
+      "added": "2026-12-14",
+      "side": "both",
+      "required": true
+    },
+    {
+      "id": "RandyKnapp-EpicLoot",
+      "name": "EpicLoot",
+      "version": "0.16.2",
+      "source": "thunderstore",
+      "url": "https://thunderstore.io/package/download/RandyKnapp/EpicLoot/0.16.2/",
+      "sha256": "62e25f6d9b561e90b9553b9e37decf92ec54cff7f13761d2001cd46fd392a94e",
+      "sizeBytes": 42350680,
+      "updated": "2026-12-10",
+      "added": "2026-12-14",
       "side": "both",
       "required": true
     },
@@ -49,6 +127,32 @@
       "required": true
     },
     {
+      "id": "Dreanegade-Hunter_Legacy",
+      "name": "Hunter Legacy",
+      "version": "1.1.16",
+      "source": "thunderstore",
+      "url": "https://thunderstore.io/package/download/Dreanegade/Hunter_Legacy/1.1.16/",
+      "sha256": "cf8fbd88267bd6377ba6fbcc987609413ada08d42e560e49f76d60d4ef1eebe6",
+      "sizeBytes": 117697931,
+      "updated": "2026-12-05",
+      "added": "2026-12-14",
+      "side": "both",
+      "required": true
+    },
+    {
+      "id": "DigiTeam-Inventory_and_QoL",
+      "name": "Inventory and QoL",
+      "version": "1.0.39",
+      "source": "thunderstore",
+      "url": "https://thunderstore.io/package/download/DigiTeam/Inventory_and_QoL/1.0.39/",
+      "sha256": "1e1d426db3cbd6f4536203e2ea98d13396ba97fbedbcbf21c315089cbf7dab5a",
+      "sizeBytes": 155072,
+      "updated": "2026-11-27",
+      "added": "2026-12-14",
+      "side": "client",
+      "required": false
+    },
+    {
       "id": "ValheimModding-Jotunn",
       "name": "Jotunn",
       "version": "2.30.3",
@@ -58,6 +162,19 @@
       "sizeBytes": 835744,
       "updated": "2026-11-26",
       "added": "2026-11-25",
+      "side": "both",
+      "required": true
+    },
+    {
+      "id": "ValheimModding-JsonDotNET",
+      "name": "JsonDotNET",
+      "version": "13.0.4",
+      "source": "thunderstore",
+      "url": "https://thunderstore.io/package/download/ValheimModding/JsonDotNET/13.0.4/",
+      "sha256": "a221c7be7163ab9739274b962fbd1f63abde65b1418839a62f02aca210868147",
+      "sizeBytes": 308392,
+      "updated": "2025-06-15",
+      "added": "2026-12-14",
       "side": "both",
       "required": true
     },
@@ -127,6 +244,32 @@
       "required": false
     },
     {
+      "id": "DigiTeam-Planting_Tools",
+      "name": "Planting Tools",
+      "version": "1.1.11",
+      "source": "thunderstore",
+      "url": "https://thunderstore.io/package/download/DigiTeam/Planting_Tools/1.1.11/",
+      "sha256": "d2c562622da18d07932ed69af07194c751f76f1a8e911d78b355727ffd8d65a4",
+      "sizeBytes": 125623,
+      "updated": "2026-11-21",
+      "added": "2026-12-14",
+      "side": "client",
+      "required": false
+    },
+    {
+      "id": "DigiTeam-Portal_List",
+      "name": "Portal List",
+      "version": "1.0.12",
+      "source": "thunderstore",
+      "url": "https://thunderstore.io/package/download/DigiTeam/Portal_List/1.0.12/",
+      "sha256": "7c03b8b6d13925f575df8990e1c3e112ea0acb1c5a7c867acd0e175321b6bcc3",
+      "sizeBytes": 129755,
+      "updated": "2026-11-21",
+      "added": "2026-12-14",
+      "side": "both",
+      "required": true
+    },
+    {
       "id": "Vapok-ShieldMeBruh",
       "name": "ShieldMeBruh",
       "version": "2.1.10",
@@ -136,6 +279,19 @@
       "sizeBytes": 462090,
       "updated": "2026-12-04",
       "added": "2026-11-25",
+      "side": "both",
+      "required": true
+    },
+    {
+      "id": "DigiTeam-Ultimate_Builder",
+      "name": "Ultimate Builder",
+      "version": "1.6.11",
+      "source": "thunderstore",
+      "url": "https://thunderstore.io/package/download/DigiTeam/Ultimate_Builder/1.6.11/",
+      "sha256": "eef80329b17e1794987bdc4aa19bcb480ad213f3280a3a80065c0dba3b897615",
+      "sizeBytes": 315706,
+      "updated": "2026-11-27",
+      "added": "2026-12-14",
       "side": "both",
       "required": true
     },
@@ -153,6 +309,19 @@
       "required": false
     },
     {
+      "id": "Dreanegade-Warrior_Glory",
+      "name": "Warrior Glory",
+      "version": "1.1.1",
+      "source": "thunderstore",
+      "url": "https://thunderstore.io/package/download/Dreanegade/Warrior_Glory/1.1.1/",
+      "sha256": "3ca366b00c1a28afe06ef74628e501a8e5d3ab3188b46af3699df03d8cb59192",
+      "sizeBytes": 135649163,
+      "updated": "2026-12-03",
+      "added": "2026-12-14",
+      "side": "both",
+      "required": true
+    },
+    {
       "id": "DJAventuras-Wavekeeper",
       "name": "Wavekeeper",
       "version": "0.3.0",
@@ -162,6 +331,19 @@
       "sizeBytes": 184118,
       "updated": "2026-12-02",
       "added": "2026-12-02",
+      "side": "both",
+      "required": true
+    },
+    {
+      "id": "DigiTeam-World_and_Performance",
+      "name": "World and Performance",
+      "version": "1.0.24",
+      "source": "thunderstore",
+      "url": "https://thunderstore.io/package/download/DigiTeam/World_and_Performance/1.0.24/",
+      "sha256": "60e5de3e9974ed5b045a7df4ebe476a7374cc37b9934e2f8a46b2529cdf15b39",
+      "sizeBytes": 169515,
+      "updated": "2026-11-26",
+      "added": "2026-12-14",
       "side": "both",
       "required": true
     },
