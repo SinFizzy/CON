@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "minLauncherVersion": null,
-  "generatedAt": "2026-12-14T14:03:45.4200346+00:00",
+  "generatedAt": "2026-12-15T17:22:44.219234+00:00",
   "server": {
     "id": "con-server",
     "name": "CON",
@@ -179,19 +179,6 @@
       "required": true
     },
     {
-      "id": "Krool-Krool_World_UI",
-      "name": "Krool World UI",
-      "version": "0.21.1",
-      "source": "thunderstore",
-      "url": "https://thunderstore.io/package/download/Krool/Krool_World_UI/0.21.1/",
-      "sha256": "1a2015d597e4634b75a956ddf290bc9dc46fac33634fb05a8d8a7a1427e2f2b6",
-      "sizeBytes": 675933,
-      "updated": "2026-12-09",
-      "added": "2026-11-25",
-      "side": "client",
-      "required": false
-    },
-    {
       "id": "Dreanegade-Magic_Supremacy",
       "name": "Magic Supremacy",
       "version": "3.1.7",
@@ -311,12 +298,12 @@
     {
       "id": "Dreanegade-Warrior_Glory",
       "name": "Warrior Glory",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "source": "thunderstore",
-      "url": "https://thunderstore.io/package/download/Dreanegade/Warrior_Glory/1.1.1/",
-      "sha256": "3ca366b00c1a28afe06ef74628e501a8e5d3ab3188b46af3699df03d8cb59192",
-      "sizeBytes": 135649163,
-      "updated": "2026-12-03",
+      "url": "https://thunderstore.io/package/download/Dreanegade/Warrior_Glory/1.2.0/",
+      "sha256": "febe75c10d4266a98d7fc21a4b4e69c6eff1f857bd817c4ef73938a7806aac38",
+      "sizeBytes": 143062487,
+      "updated": "2026-12-15",
       "added": "2026-12-14",
       "side": "both",
       "required": true
