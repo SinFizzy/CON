@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "minLauncherVersion": null,
-  "generatedAt": "2026-12-15T17:22:44.219234+00:00",
+  "generatedAt": "2026-12-15T23:16:54.1356011+00:00",
   "server": {
     "id": "con-server",
     "name": "CON",
@@ -71,8 +71,8 @@
       "sizeBytes": 157045,
       "updated": "2026-11-28",
       "added": "2026-12-14",
-      "side": "both",
-      "required": true
+      "side": "client",
+      "required": false
     },
     {
       "id": "DigiTeam-Crafting_and_Automation",
